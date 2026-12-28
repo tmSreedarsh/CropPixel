@@ -62,8 +62,4 @@ An unsupervised classification gives an image with hundreds of numbered clusters
 
 QGIS 3.44 on Windows. Version 1.1.0. The plugin has its own step-by-step guide that works without internet.
 
-## Download
-
-The plugin and its code are **not available for download**. This page only explains what CropPixel does.
-
 © 2026 CropPixel. All rights reserved.
